@@ -1,12 +1,13 @@
 import React from "react";
 import { FaGithub, FaTelegramPlane } from "react-icons/fa";
 import { FiMail } from "react-icons/fi";
+import Section from "./Section";
 
 function Hero() {
   return (
-    <section className="relative min-h-[600px] overflow-hidden bg-gradient-to-br from-[#050812] via-[#080b18] to-[#0b1024]">    
-      <div className="flex flex-col items-start justify-center ml-30">
-        <div className=" rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm text-white/80">
+    <Section >
+      <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center px-8 m-10">
+        <div className=" rounded-lg border border-white/10 bg-white/5 px-2 py-2 text-sm text-white/80">
           👋 Hi, I'm
         </div>
 
@@ -63,7 +64,7 @@ function Hero() {
           </a>
         </div>
       </div>
-    </section>
+    </Section >
   );
 }
 
