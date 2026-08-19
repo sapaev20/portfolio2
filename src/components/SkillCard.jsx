@@ -2,7 +2,7 @@ import React from "react";
 
 function SkillCard({ icon, name, level }) {
   return (
-    <div className="flex h-36 flex-col items-center justify-center rounded-lg border border-white/10 bg-white/5 px-3">
+    <div className="flex h-36 flex-col items-center justify-center rounded-lg border border-white/10 bg-white/5 px-3 transition-transform duration-300 hover:scale-110">
       <div className="text-4xl">{icon}</div>
 
       <p className="mt-2 text-sm font-medium text-white">{name}</p>

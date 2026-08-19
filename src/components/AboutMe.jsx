@@ -6,12 +6,11 @@ function AboutMe() {
   return (
     <Section >
       <div className="mx-auto w-full max-w-7xl px-8 py-8">
-        <p className="flex items-center gap-2 text-sm font-medium text-purple-400">
-          <span>•</span>
-          About Me
+        <p className=" text-sm font-medium text-purple-400">
+          • About Me
         </p>
 
-        <div className="mt-2 grid grid-cols-[1fr_1.2fr] gap-12">
+        <div className="mt-2 grid grid-cols-2 gap-12">
           {/* CHAP taraf */}
           <div>
             <h3 className="text-3xl font-bold text-white">Who am I?</h3>
@@ -26,7 +25,7 @@ function AboutMe() {
           </div>
 
           {/* O'NG taraf */}
-          <div className="grid grid-cols-2 gap-x-10 gap-y-6">
+          <div className="grid grid-cols-2 gap-x-12 gap-y-6">
             <div className="flex items-center gap-3">
               <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-white">
                 <FiUser />
