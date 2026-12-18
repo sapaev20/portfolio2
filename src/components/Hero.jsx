@@ -5,7 +5,7 @@ import Section from "./Section";
 
 function Hero() {
   return (
-    <Section>
+    <Section id="home">
       <div className="mx-auto flex w-full max-w-7xl flex-col items-start justify-center px-8 m-10">
         <div className=" rounded-lg border border-white/10 bg-white/5 px-2 py-2 text-sm text-white/80">
           👋 Hi, I'm

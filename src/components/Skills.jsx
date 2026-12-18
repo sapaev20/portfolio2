@@ -7,7 +7,7 @@ import { DiResponsive } from "react-icons/di";
 
 function Skills() {
   return (
-    <Section>
+    <Section id="skills">
       <div className="mx-auto w-full max-w-7xl px-8 py-8">
         <p className="text-sm font-medium text-purple-400">• My Skills</p>
         <div className="mt-3 grid grid-cols-6 gap-3 ">

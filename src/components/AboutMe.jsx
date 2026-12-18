@@ -4,7 +4,7 @@ import Section from "./Section";
 
 function AboutMe() {
   return (
-    <Section >
+    <Section id="about">
       <div className="mx-auto w-full max-w-7xl px-8 py-8">
         <p className=" text-sm font-medium text-purple-400">
           • About Me
@@ -71,8 +71,8 @@ function AboutMe() {
 
               <div>
                 <p className="text-xs text-gray-400">Availability:</p>
-                <p className="mt-1 text-sm text-green-400">
-                  Available for work
+                <p className="mt-1 text-sm text-yellow-400">
+                  Temporarily unavailable for work.
                 </p>
               </div>
             </div>

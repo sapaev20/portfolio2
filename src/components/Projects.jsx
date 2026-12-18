@@ -4,7 +4,7 @@ import Section from "./Section";
 
 function Projects() {
   return (
-    <Section>
+    <Section id="projects">
       <div className="mx-auto w-full max-w-7xl px-8 py-12">
         <p className="text-sm font-medium text-purple-400">• My Projects</p>
 

@@ -5,7 +5,7 @@ import { FaRocket } from "react-icons/fa";
 
 function Services() {
   return (
-    <Section>
+    <Section id="services"> 
       <div className="mx-auto w-full max-w-7xl px-8 py-12">
         <p className="text-sm font-medium text-purple-400 mb-4">
           • My Services
